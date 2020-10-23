@@ -4,9 +4,11 @@
 
 Learning about funtional programming
 
-Code reformating
+Learning about map and filter
 
 Dataset cleaning
+
+Code reformating
 
 ## Week 2
 
