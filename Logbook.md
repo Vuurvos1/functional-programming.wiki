@@ -52,9 +52,11 @@
 - Brainstorming more Research questions
 - Gave feedback to other students in the support group about there Research questions
 
-###### 29-10-2020 -
+###### 29-10-2020 - Guest lecture Serena Volkskrant
 
--
+- Lecture from Serena about data vizualisations at the Volkskrant
+- Peer feedback
+- Updating the wiki and readme
 
 ###### 30-10-2020 -
 
