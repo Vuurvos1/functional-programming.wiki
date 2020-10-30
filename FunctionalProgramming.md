@@ -70,6 +70,56 @@ Some advantages of Functional Programming include
 - Efficiency
 - Nested functions
 
+## My functional patterns
+
+I have a main funtion containing all the logic of the app
+
+```js
+async function mainCode() {
+  // execute all main app logic here
+}
+
+mainCode();
+```
+
+all functions are split into modules which I can import in my main `index.js` file
+
+```js
+// importing modules containing functions
+const getData = require('./modules/getData');
+const dataHelper = require('./modules/dataHelpers');
+
+async function mainCode() {
+  const filePathParkeergebied = 'output/specificatiesParkeergebied.json';
+  // use the getData module go load a local file
+  const Parkeergebied = getData.getLocalData(filePathParkeergebied);
+
+  // use the dataHelper module to get a geo location using an AreaId
+  const u = dataHelper.getLocationByAreaId(Parkeergebied);
+  console.log(u[0], u[1], u[2]);
+}
+```
+
+Inside my modules I will then export the funtions
+
+```js
+/**
+ * Fetch and return data from an api
+ * @param {string} filePath - String containing file path to local data
+ * @return {string} Data from local file
+ */
+const getLocalData = (filePath) => {
+  // add ../ because this is one folder deeper than the usual file
+  const data = require(`./../${filePath}`);
+  return data;
+};
+
+module.exports = {
+  getLocalData,
+  // export more functions if needed
+};
+```
+
 ## Sources
 
 Elliott, E. (2019, July 2). Master the JavaScript Interview: What is Functional Programming? Medium. https://link.medium.com/vHX7Nzr8o7

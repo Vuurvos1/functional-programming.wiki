@@ -1,13 +1,18 @@
-# Vizualizing data
+# Vizualizing survey data
 
 ## From for to .map
 
 from
 
 ```js
+const tempArr
+
 for (let i of dataset) {
   // manipulate data
+  tempArr.push(i);
 }
+
+return tempArr
 ```
 
 to
@@ -15,6 +20,7 @@ to
 ```js
 dataset.map((i) => {
   // manipulate data
+  return i;
 });
 ```
 

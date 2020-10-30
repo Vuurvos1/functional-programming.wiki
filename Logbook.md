@@ -58,9 +58,11 @@
 - Peer feedback
 - Updating the wiki and readme
 
-###### 30-10-2020 -
+###### 30-10-2020 - Starting with D3
 
--
+- Lecture from Laurens about D3.js
+- Updating the wiki
+- Small bit of coding
 
 ## Week 3
 
@@ -86,12 +88,12 @@
 
 ## Week 4
 
-######
+###### 9-11-2020 -
 
-######
+###### 10-11-2020 -
 
-######
+###### 11-11-2020 -
 
-######
+###### 12-11-2020 -
 
-######
+###### 13-11-2020 -
